@@ -38,7 +38,7 @@ typedef struct {
 } DebugMessage;
 ```
 
-This is transmitted as a bytestream with the following format:
+This is transmitted as a bytestream with the following format (the numbers are in network byte order):
 
 ```
 0xFF 0xFF 0xFF 0xFF 0xFF timestamp messageId dataCount data[0] data[1] data[2] data[3] timestamp messageId dataCount data[0] data[1] data[2] data[3]
