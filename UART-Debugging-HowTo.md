@@ -5,7 +5,9 @@
 
 # Setup
 
-1. Connect the adapter to your computer, and check the assigned COM port in Device Manager
+1. Connect the board to your computer, and check the assigned COM port in Device Manager. At the time of writing this article, these are the assigned pins on the board:
+    - RX on PB15 (connect this to TX on the adapter)
+    - TX on PA9 (connect this to RX on the adapter)
 2. Connect to the given COM port with the terminal emulator, make sure to set the correct transmitting options. At the time of writing this article, these are the following:
     - Speed (baud rate): 115200
     - Data bits: 7
